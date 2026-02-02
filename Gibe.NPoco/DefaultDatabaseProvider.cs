@@ -5,6 +5,9 @@ using System.Data.SqlClient;
 using System.Linq;
 using System.Text;
 using NPoco;
+#if NETCORE
+using Microsoft.Data.SqlClient;
+#endif
 
 namespace Gibe.NPoco
 {
